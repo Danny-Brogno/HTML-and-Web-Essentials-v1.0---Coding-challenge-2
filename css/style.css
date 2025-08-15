@@ -1,0 +1,724 @@
+:root {
+  --normal-black: #000;
+  --normal-white: #FFF;
+  --roman-red: #CD0000;
+  --scottish-blue: #0065bd;
+  --eleganBlue: #427ed1;
+  --lighter-blue: #4c8be0;
+  --darker-yellow: #ffaf00;
+  --coral-red: #FF7F50;
+  --emerald-green: #00C957;
+  --slate-blue: #7171C6;
+  --medium-purple: #8968CD;
+  --midnight-blue: #191970;
+  --aqua: #00FFFF;
+  --ruby-red: #e0115f;
+  --scarlet-red: #ff2400;
+  --JavaScript-yellow: #F5D733;
+  --elegantGrey: #3e3e3e;
+  --lightGrey: #4d4d4f;
+  --navy-blue: rgb(0, 22, 51);
+  --lime-green: rgb(166, 207, 66);
+  --midnight-blue: #191970;
+  
+}
+
+/* DEFAULT CLASSES */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  list-style: none;
+  color: inherit;
+}
+
+li {
+  list-style: none;
+}
+
+body {
+  font-family: "Permanent Marker", cursive;
+  font-style: normal;
+  background-color: var(--midnight-blue);
+  color: var(--normal-white);
+}
+
+body::-webkit-scrollbar {
+  width: 15px;
+}
+
+body::-webkit-scrollbar-track {
+  background: var(--lime-green);
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: var(--navy-blue);
+  border-radius: 2px;
+  border: 2px solid var(--normal-white);
+  transition:0.5s;
+}
+
+body::-webkit-scrollbar-thumb:hover {
+  background: var(--elegantGrey);
+}
+
+/* ALL PURPOSE CLASSES */
+
+.flex {
+  display: flex;
+}
+
+.justify-space-around {
+  justify-content: space-around;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.hide {
+  display: none;
+}
+
+.blur {
+  filter: blur(8px);
+}
+
+.margin-top-5-em {
+  margin-top: 5em;
+}
+
+.margin-top-10-em {
+  margin-top: 10em;
+}
+
+.margin-bottom-5-em {
+  margin-bottom: 5em;
+}
+
+.margin-bottom-10-em {
+  margin-bottom: 10em;
+}
+
+.big {
+  font-size: 2em;
+}
+
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* NAVBAR START */
+/* NAVBAR START */
+/* NAVBAR START */
+/* NAVBAR START */
+/* NAVBAR START */
+
+header {
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  height: 101px;
+  width: 100%;
+  background-color: var(--navy-blue);
+  color: var(--normal-white);
+  border-bottom: 0.5px solid var(--lime-green);
+}
+
+header nav {
+  width:90%;
+  height:100%;
+  margin: 0 auto;
+  display: flex;
+}
+
+/* FIRST EEMENT IN NAVBAR - LOGO */
+header nav section:first-of-type {
+  width:70%;
+  height:100%;
+}
+
+header nav section:first-of-type img {
+  width:100px;
+  height:100px;
+}
+
+/* SECOND ELEMENT IN NAVBAR - MENU */
+header nav ul {
+  width:30%;
+  height:100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header nav ul li {
+  border-bottom: 0.5px solid transparent;
+  padding-bottom:2px;
+  font-size: 1.3em;
+}
+
+header nav ul li:hover {
+  color: var(--lime-green);
+  border-bottom: 0.5px solid var(--lime-green);
+  transition: 0.2s;
+}
+
+.menu-on {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: flex-start;
+  height: 350px;
+  width: 150px;
+  background-color: var(--normal-white);
+  border-radius: 10px;
+  z-index: 100;
+}
+
+.menu-off {
+  margin-top: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+#invisible-burger {
+  display: none;
+}
+
+/* NAVBAR END */
+/* NAVBAR END */
+/* NAVBAR END */
+/* NAVBAR END */
+/* NAVBAR END */
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* MAIN START */
+/* MAIN START */
+/* MAIN START */
+/* MAIN START */
+/* MAIN START */
+
+/* TOP JUMBOTRON START*/
+/* TOP JUMBOTRON START*/
+/* TOP JUMBOTRON START*/
+/* TOP JUMBOTRON START*/
+/* TOP JUMBOTRON START*/
+
+main .top-page {
+  height:600px;
+  min-height: 600px;
+  width:100%;
+  padding:200px 0px 50px 0px;
+  background-color: var(--elegantGrey);
+}
+
+main .jumbotron {
+  width:90%;
+  height:100%;
+  margin: 0 auto;
+  display: flex;
+}
+
+main .jumbotron .left-jumbo,
+main .jumbotron .right-jumbo {
+  width:50%;
+  height:100%;
+  display: flex;
+}
+
+main .jumbotron .left-jumbo p {
+  line-height: 60px;
+  font-size: 1.2em;
+  width:90%;
+}
+
+main .jumbotron .right-jumbo {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+main .jumbotron .right-jumbo a {
+  width:100%;
+  height: calc(70% / 3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--navy-blue);
+  color:var(--lime-green);
+  transition:0.5s;
+}
+
+main .jumbotron .right-jumbo a:hover {
+  background-color: var(--lime-green);
+  color:var(--navy-blue);
+}
+
+/* TOP JUMBOTRON END*/
+/* TOP JUMBOTRON END*/
+/* TOP JUMBOTRON END*/
+/* TOP JUMBOTRON END*/
+/* TOP JUMBOTRON END*/
+
+/* CONTAINER START*/
+/* CONTAINER START*/
+/* CONTAINER START*/
+/* CONTAINER START*/
+/* CONTAINER START*/
+
+main .container {
+  height:600px;
+  min-height: 600px;
+  width:100%;
+  margin-top:100px;
+}
+
+main .container section {
+  width:90%;
+  height:100%;
+  margin:0 auto;
+  display: flex;
+}
+
+main .container section .container-left {
+  width:50%;
+  height: 100%;
+}
+
+main .container section .container-left img {
+  height: 100%;
+  width:100%;
+  border-radius: 10px;
+}
+
+main .container section .container-right {
+  width:50%;
+  height: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+main .container section .container-right p {
+  width:90%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  line-height: 50px;
+}
+
+/* CONTAINER END*/
+/* CONTAINER END*/
+/* CONTAINER END*/
+/* CONTAINER END*/
+/* CONTAINER END*/
+
+/* BANNER START*/
+/* BANNER START*/
+/* BANNER START*/
+/* BANNER START*/
+/* BANNER START*/
+
+main .banner {
+  width:100%;
+  height:200px;
+  margin-top:100px;
+  background-color: var(--elegantGrey);
+}
+
+main .banner section {
+  width:90%;
+  height:100%;
+  margin:0 auto;
+  display: flex;
+}
+
+main .banner section div {
+  width:calc(100% / 3);
+  height:100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+main .banner section .left span:first-of-type,
+main .banner section .middle span:first-of-type,
+main .banner section .right span:first-of-type {
+  width:20%;
+  height:50%;
+  border-radius: 100%;
+  background-color: var(--normal-white);
+  margin-right: 10%;
+  border:0.5px solid var(--lime-green);
+}
+
+main .banner section .left span:first-of-type {
+  background-image: url("../img/shark1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main .banner section .middle span:first-of-type {
+  background-image: url("../img/shark2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main .banner section .right span:first-of-type {
+  background-image: url("../img/shark3.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main .banner section .left span:last-of-type,
+main .banner section .middle span:last-of-type,
+main .banner section .right span:last-of-type {
+  width:60%;
+  height:100%;
+  display: flex;
+  align-items: center;
+  margin-right: 10%;
+}
+
+
+/* BANNER END*/
+/* BANNER END*/
+/* BANNER END*/
+/* BANNER END*/
+/* BANNER END*/
+
+/* MAIN END */
+/* MAIN END */
+/* MAIN END */
+/* MAIN END */
+/* MAIN END */
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* LARGE - MEDIA QUERY START */
+/* LARGE - MEDIA QUERY START */
+/* LARGE - MEDIA QUERY START */
+/* LARGE - MEDIA QUERY START */
+/* LARGE - MEDIA QUERY START */
+
+@media screen and (max-width: 1616px) {
+  
+  /* NAVBAR */
+  header nav section:first-of-type {
+    width:50%;
+  }
+  
+  header nav ul {
+    width:50%;
+  }
+  
+  /* MAIN */
+  main .top-page,
+  main .container,
+  main .banner {
+    height: initial;
+    min-height: initial;
+  }
+  
+  main .jumbotron,
+  main .container section,
+  main .banner section {
+    flex-direction: column;
+  }
+  
+  main .jumbotron .left-jumbo,
+  main .container section .container-left,
+  main .container section .container-right {
+    width:100%;
+  }
+  
+  main .jumbotron .right-jumbo {
+    display: none;
+  }
+  
+  main .banner section div {
+    width:100%;
+    padding: 4em 0em;
+    justify-content: space-evenly;
+  }
+  
+  main .banner section .left span:first-of-type,
+  main .banner section .middle span:first-of-type,
+  main .banner section .right span:first-of-type {
+    width:100px;
+    height:100px;
+    margin:0;
+  }
+  
+  main .banner section .left span:last-of-type,
+  main .banner section .middle span:last-of-type,
+  main .banner section .right span:last-of-type {
+    width:60%;
+    height:100%;
+    display: flex;
+    align-items: center;
+    margin: 0%;
+  }
+  
+}
+
+/* LARGE - MEDIA QUERY END */
+/* LARGE - MEDIA QUERY END */
+/* LARGE - MEDIA QUERY END */
+/* LARGE - MEDIA QUERY END */
+/* LARGE - MEDIA QUERY END */
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* MEDIUM - MEDIA QUERY START */
+/* MEDIUM - MEDIA QUERY START */
+/* MEDIUM - MEDIA QUERY START */
+/* MEDIUM - MEDIA QUERY START */
+/* MEDIUM - MEDIA QUERY START */
+
+@media screen and (max-width: 1316px) and (max-width: 1023px) {
+  
+  header nav section:first-of-type {
+    width:30%;
+  }
+  
+  header nav ul {
+    width:70%;
+  }
+  
+  header nav ul li {
+    font-size: 1em;
+  }
+  
+  /* MAIN */
+  main .top-page,
+  main .container,
+  main .banner {
+    height: initial;
+    min-height: initial;
+  }
+  
+  main .jumbotron,
+  main .container section,
+  main .banner section {
+    flex-direction: column;
+  }
+  
+  main .jumbotron .left-jumbo,
+  main .container section .container-left,
+  main .container section .container-right {
+    width:100%;
+    justify-content: flex-start;
+  }
+  
+  main .jumbotron .right-jumbo {
+    display: none;
+  }
+  
+  main .banner section div {
+    width:100%;
+    padding: 4em 0em;
+    justify-content: space-evenly;
+  }
+  
+  main .banner section .left span:first-of-type,
+  main .banner section .middle span:first-of-type,
+  main .banner section .right span:first-of-type {
+    width:100px;
+    height:100px;
+    margin:0;
+  }
+  
+  main .banner section .left span:last-of-type,
+  main .banner section .middle span:last-of-type,
+  main .banner section .right span:last-of-type {
+    width:60%;
+    height:100%;
+    display: flex;
+    align-items: center;
+    margin: 0%;
+  }
+  
+}
+
+/* MEDIUM - MEDIA QUERY END */
+/* MEDIUM - MEDIA QUERY END */
+/* MEDIUM - MEDIA QUERY END */
+/* MEDIUM - MEDIA QUERY END */
+/* MEDIUM - MEDIA QUERY END */
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+
+@media screen and (max-width: 1024px) and (orientation: portrait) {
+  
+  header nav {
+    flex-direction: row-reverse;
+  }
+  
+  header section:first-of-type {
+    width:100% !important;
+    display: flex;
+    justify-content: center;
+  }
+  
+  header nav ul {
+    display: flex;
+    position: absolute;
+    top:0;
+    left:10px;
+  }
+  
+  header nav ul li.gone {
+    display:none;
+  }
+  
+  #invisible-burger {
+    font-size: 30px;
+    display: block;
+    color: var(--normal-white);
+  }
+
+  #invisible-burger .dropdown {
+    position:relative;
+    padding: 10px;
+  }
+
+  #invisible-burger .dropdown li {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+    font-size: 60%;
+    color: var(--normal-black);
+  }
+
+  #invisible-burger .dropdown li:hover {
+    background-color: lime;
+    border-radius: 5px;
+  }
+  
+  #invisible-burger .drop-links {
+    font-size: 30px;
+  }
+  
+  /* MAIN */
+  main .top-page,
+  main .container,
+  main .banner {
+    height: initial;
+    min-height: initial;
+  }
+  
+  main .top-page {
+    padding: 150px 0px 50px 0px;
+  }
+  
+  main .container {
+    margin-top: 50px;
+  }
+  
+  main .jumbotron,
+  main .container section,
+  main .banner section {
+    flex-direction: column;
+  }
+  
+  main .jumbotron .left-jumbo,
+  main .container section .container-left,
+  main .container section .container-right {
+    width:100%;
+    justify-content: flex-start;
+  }
+  
+  main .container section .container-left {
+    margin-bottom:30px;
+  }
+  
+  main .jumbotron .right-jumbo {
+    display: none;
+  }
+  
+  main .banner {
+    margin-top: 50px;
+  }
+  
+  main .banner section div {
+    width:100%;
+    padding: 2em 0em;
+    justify-content: space-evenly;
+  }
+  
+  main .banner section .left span:first-of-type,
+  main .banner section .middle span:first-of-type,
+  main .banner section .right span:first-of-type {
+    width:100px;
+    height:100px;
+    margin:0;
+  }
+  
+  main .banner section .left span:last-of-type,
+  main .banner section .middle span:last-of-type,
+  main .banner section .right span:last-of-type {
+    width:60%;
+    height:100%;
+    display: flex;
+    align-items: center;
+    margin: 0%;
+  }
+  
+  /* OTHERS */
+  
+  main .jumbotron .left-jumbo p,
+  main .container section .container-right p {
+    line-height: 40px;
+    font-size: 0.9em;
+    width:100%;
+  }
+  
+}
+
+/* SMALL - MEDIA QUERY END */
+/* SMALL - MEDIA QUERY END */
+/* SMALL - MEDIA QUERY END */
+/* SMALL - MEDIA QUERY END */
+/* SMALL - MEDIA QUERY END */
